@@ -6,7 +6,7 @@
 
 # Hunter's ZMK Config for TOTEM
 
-If you didn't notice, this is a fork. The original is [here](https://github.com/GEIGEIGEIST/zmk-config-totem).
+This is a fork. The original is [here](https://github.com/GEIGEIGEIST/zmk-config-totem).
 [Here](https://github.com/GEIGEIGEIST/totem) you can find the hardware files and build guide.\
 [Here](https://github.com/GEIGEIGEIST/qmk-config-totem) you can find the QMK config for the TOTEM.
 
